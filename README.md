@@ -2,7 +2,7 @@
 # TP 3 : Configuration des cibles et gestion des services par systemd
 
 **Module :** Administration Unix, 4IIR, EMSI
-**Professeur :** M. M.Noreddine Abghour
+**Professeur :** M.Noreddine Abghour
 **Étudiante :** Hajar Mahraja
 **Année :** 2026/2027
 **Environnement :** Red Hat Enterprise Linux 9 (VMware Workstation), noyau 5.14.0-687.5.3.el9_8.x86_64
