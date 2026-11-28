@@ -1,0 +1,137 @@
+7.290s sys-module-fuse.device
+7.191s kdump.service
+7.001s dev-ttyS0.device
+7.001s sys-devices-platform-serial8250-tty-ttyS0.device
+6.999s dev-ttyS2.device
+6.999s sys-devices-platform-serial8250-tty-ttyS2.device
+6.997s dev-ttyS3.device
+6.997s sys-devices-platform-serial8250-tty-ttyS3.device
+6.985s sys-devices-platform-serial8250-tty-ttyS1.device
+6.985s dev-ttyS1.device
+6.875s sys-module-configfs.device
+6.502s sys-subsystem-net-devices-ens160.device
+6.502s sys-devices-pci0000:00-0000:00:15.0-0000:03:00.0-net-ens160.device
+6.390s dev-disk-by\x2dpath-pci\x2d0000:0b:00.0\x2dnvme\x2d1\x2dpart3.device
+6.390s dev-disk-by\x2dpartuuid-abecb4e6\x2d0675\x2d4937\x2da5f2\x2dd2296ee63428.device
+6.390s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000_1\x2dpart3.device
+6.390s dev-disk-by\x2did-nvme\x2deui.6b066a7271d663bf000c2962f7cae726\x2dpart3.device
+6.390s sys-devices-pci0000:00-0000:00:16.0-0000:0b:00.0-nvme-nvme0-nvme0n1-nvme0n1p3.device
+6.390s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000\x2dpart3.device
+6.390s dev-nvme0n1p3.device
+6.224s plymouth-quit-wait.service
+6.083s dev-disk-by\x2did-nvme\x2deui.6b066a7271d663bf000c2962f7cae726\x2dpart2.device
+6.083s dev-disk-by\x2dpath-pci\x2d0000:0b:00.0\x2dnvme\x2d1\x2dpart2.device
+6.083s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000_1\x2dpart2.device
+6.083s sys-devices-pci0000:00-0000:00:16.0-0000:0b:00.0-nvme-nvme0-nvme0n1-nvme0n1p2.device
+6.083s dev-disk-by\x2duuid-f9a91b1d\x2d5b17\x2d4934\x2da2d8\x2d041d362beae4.device
+6.083s dev-disk-by\x2dpartuuid-98ac44b1\x2d7ed5\x2d4c0c\x2dbd18\x2ddc73d8860a08.device
+6.083s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000\x2dpart2.device
+6.083s dev-nvme0n1p2.device
+6.060s dev-disk-by\x2dpath-pci\x2d0000:0b:00.0\x2dnvme\x2d1\x2dpart1.device
+6.060s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000_1\x2dpart1.device
+6.060s dev-disk-by\x2duuid-7F41\x2d261E.device
+6.060s dev-nvme0n1p1.device
+6.060s sys-devices-pci0000:00-0000:00:16.0-0000:0b:00.0-nvme-nvme0-nvme0n1-nvme0n1p1.device
+6.060s dev-disk-by\x2did-nvme\x2deui.6b066a7271d663bf000c2962f7cae726\x2dpart1.device
+6.060s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000\x2dpart1.device
+6.060s dev-disk-by\x2dpartuuid-58ce4130\x2da9fd\x2d4759\x2d8a48\x2dc0aefb998fb2.device
+6.060s dev-disk-by\x2dpartlabel-EFI\x5cx20System\x5cx20Partition.device
+6.039s sys-devices-pci0000:00-0000:00:16.0-0000:0b:00.0-nvme-nvme0-nvme0n1.device
+6.039s dev-disk-by\x2did-nvme\x2deui.6b066a7271d663bf000c2962f7cae726.device
+6.039s dev-disk-by\x2ddiskseq-1.device
+6.039s dev-disk-by\x2dpath-pci\x2d0000:0b:00.0\x2dnvme\x2d1.device
+6.039s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000.device
+6.039s dev-nvme0n1.device
+6.039s dev-disk-by\x2did-nvme\x2dVMware_Virtual_NVMe_Disk_VMware_NVME_0000_1.device
+5.885s dev-disk-by\x2dpath-pci\x2d0000:02:03.0\x2data\x2d2.0.device
+5.885s sys-devices-pci0000:00-0000:00:11.0-0000:02:03.0-ata4-host3-target3:0:0-3:0:0:0-block-sr0.device
+5.885s dev-sr0.device
+5.885s dev-cdrom.device
+5.885s dev-disk-by\x2did-ata\x2dVMware_Virtual_SATA_CDRW_Drive_01000000000000000001.device
+5.885s dev-disk-by\x2dpath-pci\x2d0000:02:03.0\x2data\x2d2.device
+5.812s dev-disk-by\x2ddiskseq-3.device
+5.812s dev-disk-by\x2duuid-2026\x2d05\x2d11\x2d17\x2d14\x2d45\x2d00.device
+5.812s dev-disk-by\x2dlabel-RHEL\x2d9\x2d8\x2d0\x2dBaseOS\x2dx86_64.device
+3.354s firewalld.service
+3.121s systemd-udev-settle.service
+2.239s dracut-initqueue.service
+1.903s fwupd.service
+1.272s initrd-switch-root.service
+1.185s tuned.service
+1.084s rhsm.service
+ 938ms tuned-ppd.service
+ 766ms udisks2.service
+ 753ms NetworkManager.service
+ 663ms systemd-udev-trigger.service
+ 663ms dnf-makecache.service
+ 642ms user@1000.service
+ 640ms NetworkManager-wait-online.service
+ 630ms chronyd.service
+ 576ms polkit.service
+ 514ms accounts-daemon.service
+ 431ms upower.service
+ 388ms dracut-pre-udev.service
+ 386ms systemd-logind.service
+ 386ms systemd-vconsole-setup.service
+ 382ms cups.service
+ 369ms dracut-cmdline.service
+ 328ms avahi-daemon.service
+ 309ms systemd-tmpfiles-setup.service
+ 308ms lvm2-monitor.service
+ 268ms dbus-broker.service
+ 267ms dracut-pre-pivot.service
+ 252ms systemd-journald.service
+ 244ms switcheroo-control.service
+ 239ms dracut-shutdown.service
+ 238ms logrotate.service
+ 220ms ModemManager.service
+ 210ms foomaticrip-upgrade.service
+ 202ms sshd.service
+ 202ms dev-hugepages.mount
+ 201ms dev-mapper-rhel\x2dswap.swap
+ 201ms sssd-kcm.service
+ 194ms dev-mqueue.mount
+ 192ms systemd-tmpfiles-setup-dev.service
+ 192ms systemd-user-sessions.service
+ 180ms sys-kernel-debug.mount
+ 176ms sys-kernel-tracing.mount
+ 176ms auditd.service
+ 173ms systemd-udevd.service
+ 169ms rtkit-daemon.service
+ 161ms kmod-static-nodes.service
+ 155ms rsyslog.service
+ 141ms initrd-cleanup.service
+ 128ms nis-domainname.service
+ 119ms systemd-sysusers.service
+ 110ms user-runtime-dir@1000.service
+ 105ms gdm.service
+ 103ms systemd-remount-fs.service
+ 103ms systemd-modules-load.service
+ 101ms plymouth-switch-root.service
+ 100ms systemd-network-generator.service
+  96ms systemd-sysctl.service
+  86ms systemd-tmpfiles-clean.service
+  80ms colord.service
+  69ms systemd-fsck@dev-disk-by\x2duuid-7F41\x2d261E.service
+  65ms rhsmcertd.service
+  63ms run-vmblock\x2dfuse.mount
+  60ms systemd-random-seed.service
+  57ms systemd-boot-update.service
+  57ms initrd-parse-etc.service
+  50ms boot-efi.mount
+  44ms boot.mount
+  44ms home.mount
+  37ms modprobe@efi_pstore.service
+  29ms systemd-journal-flush.service
+  29ms plymouth-read-write.service
+  29ms systemd-update-utmp.service
+  26ms wpa_supplicant.service
+  24ms systemd-fsck-root.service
+  23ms modprobe@sd_mod.service
+  22ms initrd-udevadm-cleanup-db.service
+  18ms plymouth-start.service
+  16ms systemd-update-utmp-runlevel.service
+  14ms modprobe@drm.service
+   9ms sys-fs-fuse-connections.mount
+   7ms modprobe@fuse.service
+   7ms modprobe@configfs.service

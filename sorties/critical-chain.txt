@@ -1,0 +1,24 @@
+The time when unit became active or started is printed after the "@" character.
+The time the unit took to start is printed after the "+" character.
+
+graphical.target @17.672s
+└─multi-user.target @17.672s
+  └─plymouth-quit-wait.service @11.445s +6.224s
+    └─systemd-user-sessions.service @11.177s +192ms
+      └─network.target @11.086s
+        └─wpa_supplicant.service @17.170s +26ms
+          └─basic.target @6.171s
+            └─dbus-broker.service @5.891s +268ms
+              └─dbus.socket @5.867s
+                └─sysinit.target @5.853s
+                  └─systemd-update-utmp.service @5.823s +29ms
+                    └─auditd.service @5.635s +176ms
+                      └─systemd-tmpfiles-setup.service @5.311s +309ms
+                        └─local-fs.target @5.291s
+                          └─run-credentials-systemd\x2dtmpfiles\x2dsetup.service.mount @5.324s
+                            └─local-fs-pre.target @5.128s
+                              └─systemd-tmpfiles-setup-dev.service @1.444s +192ms
+                                └─kmod-static-nodes.service @1.210s +161ms
+                                  └─systemd-journald.socket
+                                    └─system.slice
+                                      └─-.slice
