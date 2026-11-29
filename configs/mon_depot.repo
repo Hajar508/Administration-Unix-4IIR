@@ -1,0 +1,6 @@
+[mon_depot]
+name=Mon Depot Local
+baseurl=file:///var/www/html/mon_depot
+gpgcheck=0
+enabled=1
+

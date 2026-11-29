@@ -1,0 +1,11 @@
+[local-baseos]
+name=Local BaseOS
+baseurl=file:///mnt/cdrom/BaseOS
+enabled=1
+gpgcheck=0
+
+[local-appstream]
+name=Local AppStream
+baseurl=file:///mnt/cdrom/AppStream
+enabled=1
+gpgcheck=0
