@@ -1,0 +1,8 @@
+[Unit]
+Description=Service personnalisé de test
+
+[Service]
+ExecStart=/bin/bash /usr/local/bin/custom_service.sh
+
+[Install]
+WantedBy=multi-user.target
