@@ -6,9 +6,9 @@
 
 | TP | Sujet | Compte rendu |
 |---|---|---|
-| TP 2 | Chargeur de démarrage GRUB2 | [TP2-GRUB2](TP2-GRUB2/) |
-| TP 3 | Gestion des services avec systemd | [TP3-Systemd](TP3-Systemd/) |
-| TP 4 | Gestion des paquetages | [TP4-Paquetages](TP4-Paquetages/) |
-| TP 5 | Intégration dans les réseaux sous Linux | [TP5-Reseaux](TP5-Reseaux/) |
+| TP 2 | Chargeur de démarrage GRUB2 | [TP2-GRUB2](tp2-grub2/) |
+| TP 3 | Gestion des services avec systemd | [TP3-Systemd](tp3-systemd/) |
+| TP 4 | Gestion des paquetages | [TP4-Paquetages](tp4-paquetages/) |
+| TP 5 | Intégration dans les réseaux sous Linux | [TP5-Reseaux](tp5-reseaux/) |
 
 Chaque dossier contient le compte rendu (`README.md`), les captures d'écran et les fichiers de configuration du TP.
