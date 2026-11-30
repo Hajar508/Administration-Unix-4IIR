@@ -328,7 +328,7 @@ cat /etc/hostname
 cat /etc/hosts
 echo "192.168.1.200   serveur-test.local" >> /etc/hosts
 cat /etc/hosts
-ping -c 4 serveur-test.local
+ping -c 2 serveur-test.local
 ```
 ![fichier hosts](captures/25-etc-hosts.png)
 
